@@ -1,6 +1,7 @@
 => 10 classes of Util.java .
 Java.util package contains the collections framework, legacy collection classes, event model, date and time facilities, internationalization, and miscellaneous utility classes.
 The classes of java.util are :+1: 
+
 1.java.util Array
 2.java.util Currency
 3.java.util date
@@ -25,6 +26,7 @@ nextBoolean()	Accept a boolean
 nextFloat()	Accept a float
 nextDouble()	Accept a double
 =>We import the Scanner class using the following line. 
+
 import java.util.Scanner;
 The import statement should be the first line in our program. And then as usual we write the code for our class or program, similar to what we have done earlier. 
 
@@ -48,7 +50,9 @@ public class Addition {
 } 
    }
 }  
+
 =>Other Pakages that use util.java are:
+
 1.java.applet
 2.java.awt
 3.java.lang
