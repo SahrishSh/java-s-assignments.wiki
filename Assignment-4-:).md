@@ -1,5 +1,5 @@
 ### **Q=>What is Abstract and interface class in java?**
-## `**(i).Abstract()**`
+# ## `**(i).Abstract()**`
 A class must be declared abstract when it has one or more abstract methods. A method is declared abstract when it has a method heading, but no body – which means that an abstract method has no implementation code inside curly braces like normal methods do.
 When to use abstract methods in Java?
 
@@ -34,7 +34,7 @@ public class Rectangle extends Figure
 		return length * width;
 	}
 }
-## (ii)Interface in java:
+# ## (ii)Interface in java:
 An interface differs from an abstract class because an interface is not a class. An interface is essentially a type that can be satisfied by any class that implements the interface.
 
 Any class that implements an interface must satisfy 2 conditions:
