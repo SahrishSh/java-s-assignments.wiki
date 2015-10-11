@@ -10,3 +10,11 @@ For example there are 10 string instances that have same value, it means that in
 String str1 = new String("Welcome");
 String str2 = new String("Welcome");
 in the above case compiler created two new object in memory having same values.
+# =>Java String class methods:
+**1.string.uppercase()**
+String s="Sahrish Shafque"
+System.out.println(s.uppercase());   //SAHRISH SHAFIQUE
+**2.String.lowercase()**
+String s="Sahrish Shafque"
+System.out.println(s.lowercase());   //sahrish shafique
+
