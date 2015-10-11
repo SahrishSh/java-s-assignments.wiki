@@ -29,3 +29,8 @@ System.out.println(s.endswith("e")); //true
 This function will returns the result in boolean form(true/false).
 String s="Sahrish Shafque"
 System.out.println(s.startwith("Sa")); //true
+6.String.CharAt()
+The string charAt() method returns a character at specified index.
+String s="Sahrish Shafque"
+System.out.println(s.charAt(4));      // i
+System.out.println(s.charAt(11));     // f
