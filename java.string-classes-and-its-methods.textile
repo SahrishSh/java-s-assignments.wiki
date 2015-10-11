@@ -21,5 +21,11 @@ System.out.println(s.lowercase());   //sahrish shafique
 This function will remove white spaces before and after string. 
 String s="Sahrish Shafque"
 System.out.println(s.trim());//SahrishShafique
-4.
-
+4.String.endswith();
+This function will returns the result in boolean form(true/false).
+String s="Sahrish Shafque"
+System.out.println(s.endswith("e")); //true
+5.String.startswith();
+This function will returns the result in boolean form(true/false).
+String s="Sahrish Shafque"
+System.out.println(s.startwith("Sa")); //true
