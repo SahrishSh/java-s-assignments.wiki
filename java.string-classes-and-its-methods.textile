@@ -34,3 +34,8 @@ The string charAt() method returns a character at specified index.
 String s="Sahrish Shafque"
 System.out.println(s.charAt(4));      // i
 System.out.println(s.charAt(11));     // f
+7.String.lenght();
+this function will return the lenght of string.
+String s="Sahrish Shafque"
+System.out.println(s.lenght());  // 15 
+8.
