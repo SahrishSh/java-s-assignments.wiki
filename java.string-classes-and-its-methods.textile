@@ -17,7 +17,7 @@ System.out.println(s.uppercase());   //SAHRISH SHAFIQUE
 **2.String.lowercase()**
 String s="Sahrish Shafque"
 System.out.println(s.lowercase());   //sahrish shafique
-*  3.String.trim()
+**3.String.trim()**
 This function will remove white spaces before and after string. 
 String s="Sahrish Shafque"
 System.out.println(s.trim());//SahrishShafique
