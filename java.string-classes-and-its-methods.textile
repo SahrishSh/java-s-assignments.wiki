@@ -54,4 +54,6 @@ String str = "java";
 System.out.println(str.equalsIgnoreCase("JAVA")); // JAVA
 Q:what is mutable and immutable object in java?
 mutable rhat can be changed or immutable object connot be changed once declared
+An Immutable object is a kind of object whose state cannot be modified after it is created. This is as opposed to a mutable object, which can be modified after it is created.
 
+In Java, objects are referred by references. If an object is known to be immutable, the object reference can be shared. For example, Boolean, Byte, Character, Double, Float, Integer, Long, Short, and String are immutable classes in Java, but the class StringBuffer is a mutable object in addition to the immutable String.
