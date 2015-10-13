@@ -17,43 +17,41 @@ System.out.println(s.uppercase());   //SAHRISH SHAFIQUE
 **2.String.lowercase()**
 String s="Sahrish Shafque"
 System.out.println(s.lowercase());   //sahrish shafique
-3.String.trim()
+# 3.String.trim()
 This function will remove white spaces before and after string. 
 String s="Sahrish Shafque"
 System.out.println(s.trim());//SahrishShafique
-4.String.endswith();
+# 4.String.endswith();
 This function will returns the result in boolean form(true/false).
 String s="Sahrish Shafque"
 System.out.println(s.endswith("e")); //true
-5.String.startswith();
+# 5.String.startswith();
 This function will returns the result in boolean form(true/false).
 String s="Sahrish Shafque"
 System.out.println(s.startwith("Sa")); //true
-6.String.CharAt()
+# 6.String.CharAt()
 The string charAt() method returns a character at specified index.
 String s="Sahrish Shafque"
 System.out.println(s.charAt(4));      // i
 System.out.println(s.charAt(11));     // f
-7.String.lenght();
+# 7.String.lenght();
 this function will return the lenght of string.
 String s="Sahrish Shafque"
 System.out.println(s.lenght());  // 15 
-8.String.concat();
+# 8.String.concat();
 this function is used to join two strings;
 String s1="Sahrish";
 String s2="shafiq";
 str=s1.concat(s2);
 System.out.println(str); //sahrishshafiq
-9.String.replace();
+# 9.String.replace();
 this string replace the occurance of character  with new character;
 str='Remind me later';
 System.out.println(str.replace(('m','M'));  //Remind Me later
-10.String.equalsIgnoreCase()
+# 10.String.equalsIgnoreCase()
 equalsIgnoreCase() determines the equality of two Strings, ignoring thier case (upper or lower case doesn't matters with this fuction ).
 String str = "java";
 System.out.println(str.equalsIgnoreCase("JAVA")); // JAVA
-Q:what is mutable and immutable object in java?
+# Q:what is mutable and immutable object in java?
 mutable rhat can be changed or immutable object connot be changed once declared
-An Immutable object is a kind of object whose state cannot be modified after it is created. This is as opposed to a mutable object, which can be modified after it is created.
-
-In Java, objects are referred by references. If an object is known to be immutable, the object reference can be shared. For example, Boolean, Byte, Character, Double, Float, Integer, Long, Short, and String are immutable classes in Java, but the class StringBuffer is a mutable object in addition to the immutable String.
+An Immutable object is a kind of object whose state cannot be modified after it is created. This is as opposed to a mutable object, which can be modified after it is created.In Java, objects are referred by references. If an object is known to be immutable, the object reference can be shared. For example, Boolean, Byte, Character, Double, Float, Integer, Long, Short, and String are immutable classes in Java, but the class StringBuffer is a mutable object in addition to the immutable String.
